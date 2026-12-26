@@ -1,0 +1,19 @@
+/* ==========================================================================
+   TEAM 9: Tech Clubs Section
+   File: css/clubs.css
+   --------------------------------------------------------------------------
+   TODO (Team 9):
+   1. Style cards for PW IOI student tech clubs (e.g., Open Source, AI/ML, Web Dev,
+      Competitive Programming, Robotics).
+   2. Include club icon/emoji badge, meeting schedule, lead name (fictional),
+      and a CSS-only "Join / Learn More" link or tag.
+   3. Support both the homepage preview section and the full clubs.html page.
+   ========================================================================== */
+
+.clubs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-6);
+}
+
+/* TODO: Style .club-card, .club-tag, and .club-meta below */

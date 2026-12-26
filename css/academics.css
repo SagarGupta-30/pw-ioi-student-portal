@@ -1,0 +1,19 @@
+/* ==========================================================================
+   TEAM 5: Academic Dashboard
+   File: css/academics.css
+   --------------------------------------------------------------------------
+   TODO (Team 5):
+   1. Style KPI summary cards (Current GPA, Completed Credits, Active Courses).
+   2. Style a course progress list with CSS-only progress bars.
+   3. Create a clean assignment/assessment status table or card list.
+   4. Use warm orange accents for progress fills and status badges.
+   ========================================================================== */
+
+.academics-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+/* TODO: Add .kpi-card, .progress-bar, and .course-list styles below */

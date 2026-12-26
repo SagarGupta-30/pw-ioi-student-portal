@@ -1,0 +1,18 @@
+/* ==========================================================================
+   TEAM 4: Student Directory
+   File: css/directory.css
+   --------------------------------------------------------------------------
+   TODO (Team 4):
+   1. Style a responsive card grid for fictional student profiles.
+   2. Add a CSS-only visual filter bar (e.g., batch/track pills or :target tabs).
+   3. Style student cards with avatar initials, name, track, interests, and GitHub link.
+   4. Add subtle hover elevation using var(--shadow-md).
+   ========================================================================== */
+
+.directory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-6);
+}
+
+/* TODO: Style individual .student-card elements below */
