@@ -3,37 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Academic Dashboard — PW IOI Student Portal (Demo)</title>
+  <title>Academic Dashboard — PW IOI Student Portal</title>
 
-  <link rel="stylesheet" href="../css/variables.css" />
   <link rel="stylesheet" href="../css/base.css" />
   <link rel="stylesheet" href="../css/navbar.css" />
   <link rel="stylesheet" href="../css/academics.css" />
   <link rel="stylesheet" href="../css/footer.css" />
 </head>
 <body>
-  <div class="demo-banner">
-    <strong>Unofficial Workshop Demo:</strong> Community open-source starter project for PW Institute of Innovation. All student data is fictional.
-  </div>
 
   <!-- TEAM 1: NAVIGATION BAR -->
-  <header class="site-header">
-    <div class="container navbar">
-      <a href="../index.html" class="nav-brand">
-        <span>PW IOI</span> Student Portal
-      </a>
-      <nav aria-label="Main Navigation">
-        <ul class="nav-links">
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="directory.html">Directory</a></li>
-          <li><a href="academics.html" class="active">Academics</a></li>
-          <li><a href="timetable.html">Timetable</a></li>
-          <li><a href="attendance.html">Attendance</a></li>
-          <li><a href="events.html">Events</a></li>
-          <li><a href="clubs.html">Tech Clubs</a></li>
-        </ul>
-      </nav>
-    </div>
+  <header>
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="../index.html" class="nav-brand"><span>PW IOI</span> Student Portal</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="academics.html" class="active">Academics</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="attendance.html">Attendance</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="clubs.html">Tech Clubs</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
@@ -41,22 +33,17 @@
          TEAM 5: ACADEMIC DASHBOARD START
          Owner: Team 5 | CSS: css/academics.css
          TODO:
-         - Add KPI summary cards (CGPA, Credits, Current Semester, Rank/Standing).
-         - Add course progress cards with CSS-only progress bars.
-         - Add an upcoming assignments/exams table using fictional course data.
+         - Add KPI summary cards (CGPA, Credits, Semester).
+         - Add course progress bars and an upcoming assignments list.
          ===================================================================== -->
     <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h1 class="section-title">Academic Dashboard</h1>
-          <p class="section-subtitle">Track semester courses, credits, and assignment milestones.</p>
-        </div>
+      <h1 class="section-title">Academic Dashboard</h1>
+      <p class="section-subtitle">Track semester courses, credits, and upcoming assessments.</p>
 
-        <div class="placeholder-box">
-          <span class="placeholder-badge">Team 5 TODO • Academic Dashboard</span>
-          <h2>Academic Overview Placeholder</h2>
-          <p><em>TODO: Implement KPI cards, course progress bars, and assignment list in <code>pages/academics.html</code> and <code>css/academics.css</code>.</em></p>
-          <p>Sample fictional course: CS102 — Data Structures &amp; Algorithms (75% Complete)</p>
+      <div class="academics-grid">
+        <div class="card">
+          <h3>CS102 — Data Structures &amp; Algorithms</h3>
+          <p>Progress: 75% Complete</p>
         </div>
       </div>
     </section>
@@ -64,12 +51,12 @@
   </main>
 
   <!-- TEAM 10: WEBSITE FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom">
-        PW IOI Student Portal • Unofficial Workshop Demo • Built with HTML5 &amp; CSS3
-      </div>
-    </div>
+  <footer class="footer">
+    <p><strong>PW IOI Student Portal</strong> — Built with HTML5 &amp; CSS3.</p>
+    <p class="footer-note">
+      Unofficial workshop demo for PW Institute of Innovation. All student names and academic records are fictional.
+    </p>
   </footer>
+
 </body>
 </html>

@@ -12,14 +12,16 @@ This repository is an **incomplete starter website** designed for **10 student t
 - No JavaScript (`<script>` tags are not allowed)
 - No React or frontend frameworks
 - No backend or database
-- No external CSS frameworks (reuse shared tokens in `css/variables.css`)
+- No external CSS frameworks
 
-## Design Theme
+## Design Theme (Color Palette)
 
-- **Backgrounds:** Light cream (`#FAF7F2`) and ivory (`#FFFDF9`)
-- **Accents:** Warm orange (`#E86A24`)
-- **Typography:** Clean system sans-serif stack
-- **Layout:** Responsive, beginner-friendly, readable source code
+- **Cream background:** `#faf7f2`
+- **Ivory / Card background:** `#fffdf9`
+- **Footer sand background:** `#f3ece1`
+- **Warm orange accent:** `#e86a24`
+- **Text:** `#1f1a17` (primary), `#5c524b` (secondary)
+- **Borders:** `#e5ddd0`
 
 ## Team Feature Ownership (Minimizing Merge Conflicts)
 
@@ -45,8 +47,7 @@ pw-ioi-student-portal/
 │   │   └── feature.md
 │   └── pull_request_template.md
 ├── css/
-│   ├── variables.css          # Shared design tokens
-│   ├── base.css               # Shared reset & utilities
+│   ├── base.css               # Shared reset, layout & button styles
 │   └── <feature>.css          # One stylesheet per team
 ├── issues/
 │   └── 01-*.md ... 10-*.md    # 10 workshop feature issue specs
@@ -67,13 +68,3 @@ pw-ioi-student-portal/
 2. Open `index.html` in your browser to inspect the starter portal.
 3. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 4. Pick your team's issue in `issues/` (or on GitHub Issues), create a branch, and submit a Pull Request!
-
-## For Organizers: Publishing Issues
-
-Once the repository is pushed to GitHub, run:
-
-```bash
-./scripts/create-issues.sh
-```
-
-This script uses GitHub CLI (`gh`) to create all 10 issues idempotently without duplicates.

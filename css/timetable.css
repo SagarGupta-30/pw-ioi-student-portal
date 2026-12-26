@@ -1,19 +1,16 @@
 /* ==========================================================================
    TEAM 6: Weekly Class Timetable
-   File: css/timetable.css
-   --------------------------------------------------------------------------
-   TODO (Team 6):
-   1. Style a Monday–Friday (or Monday–Saturday) weekly schedule table/grid.
-   2. Highlight lab sessions, lectures, and club hours with distinct soft badges.
-   3. Ensure horizontal scroll or stacked mobile card view on small screens.
-   4. Add clear time-slot headers and room/lab labels (fictional data).
+   TODO:
+   - Build and style a Monday-Friday schedule table.
+   - Highlight lectures, labs, and mentoring sessions with soft background colors.
+   - Keep the table scrollable on small mobile screens.
    ========================================================================== */
 
-.timetable-wrapper {
+.timetable-box {
+  width: 100%;
   overflow-x: auto;
-  background-color: var(--bg-ivory);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-md);
+  background-color: #fffdf9;
+  border: 1px solid #e5ddd0;
+  border-radius: 8px;
+  padding: 20px;
 }
-
-/* TODO: Style .timetable-table, cells, and session type badges below */

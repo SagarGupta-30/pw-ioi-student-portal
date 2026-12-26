@@ -14,10 +14,10 @@ Easy
 - `css/timetable.css`
 
 ## 5. Implementation Requirements
-- Build a semantic HTML `<table>` (or CSS Grid timetable) inside `.timetable-wrapper` covering Monday–Friday and 4–5 daily time slots.
+- Build a semantic HTML `<table>` (or CSS Grid timetable) inside `.timetable-box` covering Monday–Friday and 4–5 daily time slots.
 - Include fictional course codes, room/lab numbers, and session types (`Lecture`, `Lab`, `Mentoring`).
-- Color-code session types using soft badges (e.g., `var(--accent-orange-soft)` for Labs, `var(--bg-sand)` for Lectures).
-- Ensure `.timetable-wrapper` scrolls smoothly horizontally on narrow screens or adapts cleanly for mobile.
+- Color-code session types using soft badges (e.g., `#fff0e6` for Labs, `#f3ece1` for Lectures).
+- Ensure `.timetable-box` scrolls smoothly horizontally on narrow screens or adapts cleanly for mobile.
 
 ## 6. Acceptance Criteria
 - [ ] Full Monday–Friday timetable is populated with fictional schedule data.

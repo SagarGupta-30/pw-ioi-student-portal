@@ -15,7 +15,7 @@ Easy
 
 ## 5. Implementation Requirements
 - Build a 4-card KPI summary row (e.g., Fictional CGPA, Credits Earned, Active Courses, Current Semester).
-- Create 4–5 course progress cards with CSS-only progress bars styled with `var(--accent-orange)`.
+- Create 4–5 course progress cards with CSS-only progress bars styled in warm orange (`#e86a24`).
 - Add a clean HTML table or card list for upcoming fictional assignments/exams with status badges (`Submitted`, `In Progress`, `Upcoming`).
 - Keep the table/cards readable on small screens.
 

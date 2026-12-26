@@ -16,7 +16,7 @@ Easy
 ## 5. Implementation Requirements
 - Add an overall attendance summary card showing fictional overall percentage and a note about the minimum attendance threshold (e.g., 75%).
 - Display 5–6 fictional subjects with attended/total classes, percentage, and CSS-only progress bars.
-- Use `--status-success`, `--status-warning`, and `--status-danger` tokens from `css/variables.css` to indicate standing (`Safe`, `Borderline`, `Low`).
+- Use clear status colors (`#2e7d32` for Safe, `#b45309` for Borderline, `#c62828` for Low) to indicate standing.
 - Ensure cards/rows stack cleanly on mobile viewports.
 
 ## 6. Acceptance Criteria

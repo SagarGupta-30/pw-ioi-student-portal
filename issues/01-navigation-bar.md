@@ -12,10 +12,10 @@ Beginner
 ## 4. Files Contributors Are Allowed to Modify
 - `css/navbar.css`
 - `<!-- TEAM 1: NAVIGATION BAR START / END -->` block in `index.html`
-- `<header class="site-header">` block in `pages/*.html` (to keep nav markup consistent across pages)
+- `<header>` block in `pages/*.html` (to keep nav markup consistent across pages)
 
 ## 5. Implementation Requirements
-- Style the brand logo (`PW IOI Student Portal`) with warm orange accent from `css/variables.css`.
+- Style the brand logo (`PW IOI Student Portal`) with the warm orange accent (`#e86a24`) and full-width layout (`25px` horizontal padding).
 - Style active link state (`.active`) so users can clearly see which page they are on.
 - Implement a CSS-only responsive mobile menu (e.g., `<details>`/`<summary>` or checkbox toggle) with **no JavaScript**.
 - Ensure all 7 navigation links (`Home`, `Directory`, `Academics`, `Timetable`, `Attendance`, `Events`, `Tech Clubs`) remain intact and working.

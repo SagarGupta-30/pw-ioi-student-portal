@@ -17,7 +17,7 @@ Easy
 - Populate `.directory-grid` with at least 6 fictional student cards.
 - Each card should include: CSS avatar initials, fictional name, fictional roll number, track/specialization, and interest/club tags.
 - Add a CSS-only visual filter bar (e.g., styled category pills or `:target`-based filtering) without JavaScript.
-- Use `var(--shadow-sm)` and `var(--shadow-md)` on hover for card elevation.
+- Add a clean border (`#e5ddd0`) and subtle hover shadow on cards.
 
 ## 6. Acceptance Criteria
 - [ ] At least 6 fictional student cards render in a responsive CSS Grid.

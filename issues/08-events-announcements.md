@@ -17,7 +17,7 @@ Easy
 ## 5. Implementation Requirements
 - On `pages/events.html`:
   - Add a pinned announcements section with 3–4 fictional campus notices.
-  - Add an `.events-list` grid with 4–6 fictional upcoming events (date badge with month/day, title, time, venue, category tag).
+  - Add an `.events-grid` layout with 4–6 fictional upcoming events (date badge with month/day, title, time, venue, category tag).
 - On `index.html` (within `TEAM 8` markers):
   - Show 2–3 featured event cards and a working `View All Events` link to `pages/events.html`.
 - Style both views consistently using `css/events.css`.

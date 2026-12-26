@@ -3,37 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weekly Class Timetable — PW IOI Student Portal (Demo)</title>
+  <title>Weekly Timetable — PW IOI Student Portal</title>
 
-  <link rel="stylesheet" href="../css/variables.css" />
   <link rel="stylesheet" href="../css/base.css" />
   <link rel="stylesheet" href="../css/navbar.css" />
   <link rel="stylesheet" href="../css/timetable.css" />
   <link rel="stylesheet" href="../css/footer.css" />
 </head>
 <body>
-  <div class="demo-banner">
-    <strong>Unofficial Workshop Demo:</strong> Community open-source starter project for PW Institute of Innovation. All student data is fictional.
-  </div>
 
   <!-- TEAM 1: NAVIGATION BAR -->
-  <header class="site-header">
-    <div class="container navbar">
-      <a href="../index.html" class="nav-brand">
-        <span>PW IOI</span> Student Portal
-      </a>
-      <nav aria-label="Main Navigation">
-        <ul class="nav-links">
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="directory.html">Directory</a></li>
-          <li><a href="academics.html">Academics</a></li>
-          <li><a href="timetable.html" class="active">Timetable</a></li>
-          <li><a href="attendance.html">Attendance</a></li>
-          <li><a href="events.html">Events</a></li>
-          <li><a href="clubs.html">Tech Clubs</a></li>
-        </ul>
-      </nav>
-    </div>
+  <header>
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="../index.html" class="nav-brand"><span>PW IOI</span> Student Portal</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="timetable.html" class="active">Timetable</a></li>
+        <li><a href="attendance.html">Attendance</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="clubs.html">Tech Clubs</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
@@ -41,35 +33,27 @@
          TEAM 6: WEEKLY CLASS TIMETABLE START
          Owner: Team 6 | CSS: css/timetable.css
          TODO:
-         - Build a Monday–Friday weekly schedule table inside .timetable-wrapper.
-         - Include fictional time slots, course codes, rooms/labs, and instructors.
-         - Color-code lectures, labs, and club hours using CSS classes.
+         - Build a Monday-Friday schedule table inside .timetable-box.
+         - Color-code lectures, labs, and mentoring sessions.
          ===================================================================== -->
     <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h1 class="section-title">Weekly Class Timetable</h1>
-          <p class="section-subtitle">Fictional Semester 2 schedule for lectures, labs, and mentoring.</p>
-        </div>
+      <h1 class="section-title">Weekly Class Timetable</h1>
+      <p class="section-subtitle">Semester 2 schedule for lectures, labs, and mentoring.</p>
 
-        <div class="placeholder-box timetable-wrapper">
-          <span class="placeholder-badge">Team 6 TODO • Weekly Timetable</span>
-          <h2>Timetable Grid Placeholder</h2>
-          <p><em>TODO: Build the weekly schedule table in <code>pages/timetable.html</code> and style it in <code>css/timetable.css</code>.</em></p>
-          <p>Sample slot: Mon 09:30–11:00 • Web Foundations Lab • Room B-204</p>
-        </div>
+      <div class="timetable-box">
+        <p>Monday, 09:30 AM – 11:00 AM | Web Foundations Lab | Room B-204</p>
       </div>
     </section>
     <!-- TEAM 6: WEEKLY CLASS TIMETABLE END -->
   </main>
 
   <!-- TEAM 10: WEBSITE FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom">
-        PW IOI Student Portal • Unofficial Workshop Demo • Built with HTML5 &amp; CSS3
-      </div>
-    </div>
+  <footer class="footer">
+    <p><strong>PW IOI Student Portal</strong> — Built with HTML5 &amp; CSS3.</p>
+    <p class="footer-note">
+      Unofficial workshop demo for PW Institute of Innovation. All student names and academic records are fictional.
+    </p>
   </footer>
+
 </body>
 </html>

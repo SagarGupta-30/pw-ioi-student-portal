@@ -14,7 +14,7 @@
 ## Checklist
 
 - [ ] Built with **HTML5 & CSS3 only** (no JavaScript or external frameworks)
-- [ ] Uses shared CSS tokens from `css/variables.css` (cream/ivory & warm orange theme)
+- [ ] Matches the cream (`#faf7f2`), ivory (`#fffdf9`), and warm orange (`#e86a24`) theme
 - [ ] Tested on desktop and mobile screen widths (`375px` and `1280px`)
 - [ ] Verified all navigation links work with no broken paths
 - [ ] Uses **fictional student data only** (no real personal info)

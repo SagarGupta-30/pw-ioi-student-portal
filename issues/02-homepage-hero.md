@@ -14,7 +14,7 @@ Beginner
 - `<!-- TEAM 2: HOMEPAGE HERO SECTION START / END -->` block in `index.html`
 
 ## 5. Implementation Requirements
-- Design a responsive two-column or centered hero layout using light cream/ivory backgrounds and warm orange accents from `css/variables.css`.
+- Design a responsive two-column or centered hero layout using light cream/ivory backgrounds (`#faf7f2`, `#fffdf9`) and warm orange accents (`#e86a24`).
 - Include a clear headline, brief subtitle, and two working CTA buttons (`View Academics` -> `pages/academics.html`, `Check Timetable` -> `pages/timetable.html`).
 - Add a right-side or bottom quick-stats card (using fictional numbers, e.g., Batch 2026, Semester 2, 5 Active Clubs).
 - Keep all content within the `TEAM 2` HTML comment markers.

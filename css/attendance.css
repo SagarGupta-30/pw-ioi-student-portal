@@ -1,17 +1,13 @@
 /* ==========================================================================
    TEAM 7: Attendance Page
-   File: css/attendance.css
-   --------------------------------------------------------------------------
-   TODO (Team 7):
-   1. Style an overall attendance summary card (e.g., 75% minimum threshold note).
-   2. Style subject-wise attendance rows with CSS-only percentage bars.
-   3. Use --status-success, --status-warning, and --status-danger tokens
-      to color-code attendance health.
-   4. Make the table/cards readable on mobile devices.
+   TODO:
+   - Style an overall attendance summary card (e.g., 75% minimum note).
+   - Add subject-wise attendance percentage bars.
+   - Color-code safe (#2e7d32), borderline (#b45309), and low (#c62828) status.
    ========================================================================== */
 
-.attendance-overview {
-  margin-bottom: var(--space-8);
+.attendance-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
 }
-
-/* TODO: Add .attendance-card, .attendance-bar, and status badge styles below */

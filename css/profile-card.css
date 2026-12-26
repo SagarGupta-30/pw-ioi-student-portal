@@ -1,21 +1,24 @@
 /* ==========================================================================
    TEAM 3: Student Profile Card
-   File: css/profile-card.css
-   --------------------------------------------------------------------------
-   TODO (Team 3):
-   1. Style a modern student ID / profile card with avatar initials or placeholder.
-   2. Display fictional student metadata: Name, Roll No, Batch, Track, Mentor.
-   3. Add a warm orange accent header or status pill (e.g., "Active • Sem 2").
-   4. Include quick academic summary pills (CGPA, Attendance %, Credits).
-   5. Make the card responsive for both desktop side-by-side and mobile stacked views.
+   TODO:
+   - Style a student ID card with an initials avatar circle.
+   - Add fictional student details (Roll No, Batch, Track, Mentor).
+   - Add 3 quick-stat boxes (CGPA, Attendance %, Credits).
    ========================================================================== */
 
 .profile-card {
-  background-color: var(--bg-ivory);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
-  box-shadow: var(--shadow-sm);
+  background-color: #fffdf9;
+  border: 1px solid #e5ddd0;
+  border-radius: 8px;
+  padding: 20px;
 }
 
-/* TODO: Add avatar, badge, and detail grid styles below */
+.profile-card h3 {
+  margin-bottom: 6px;
+  color: #1f1a17;
+}
+
+.profile-card p {
+  color: #5c524b;
+  font-size: 14px;
+}

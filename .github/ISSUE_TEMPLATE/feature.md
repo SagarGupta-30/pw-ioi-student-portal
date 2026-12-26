@@ -25,7 +25,7 @@ assignees: ''
 ## Implementation Requirements
 
 - Use pure HTML5 and CSS3 only (no JavaScript or external frameworks).
-- Reuse design tokens from `css/variables.css`.
+- Match the cream (`#faf7f2`), ivory (`#fffdf9`), and warm orange (`#e86a24`) theme.
 - Use fictional student data only.
 
 ## Acceptance Criteria

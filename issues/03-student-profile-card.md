@@ -17,7 +17,7 @@ Beginner
 - Display a fictional student profile (e.g., `Aarav Mehta`, Roll No `IOI-2026-042`, Batch `2026`, Track `Computer Science & AI`, Mentor `Dr. Priya Nair (Fictional)`).
 - Create a styled CSS avatar circle with initials (`AM`) and a status pill (`Active • Sem 2`).
 - Include 3 quick-stat boxes: Fictional CGPA, Attendance %, and Completed Credits.
-- Use `var(--bg-ivory)`, `var(--border-light)`, and `var(--accent-orange)` from `css/variables.css`.
+- Use the shared color palette (`#fffdf9` card background, `#e5ddd0` border, `#e86a24` orange accent).
 
 ## 6. Acceptance Criteria
 - [ ] Profile card replaces the placeholder box in `index.html`.

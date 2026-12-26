@@ -1,18 +1,13 @@
 /* ==========================================================================
    TEAM 8: Events and Announcements
-   File: css/events.css
-   --------------------------------------------------------------------------
-   TODO (Team 8):
-   1. Style event cards with date badge (month + day), title, venue, and tag.
-   2. Style a pinned announcements list with warm orange category pills.
-   3. Support both the homepage preview section and the full events.html page.
-   4. Add clean spacing and hover states.
+   TODO:
+   - Style event cards with date badge, venue, and category tag.
+   - Style a pinned announcements list.
+   - Keep both the index.html preview and pages/events.html consistent.
    ========================================================================== */
 
-.events-list {
+.events-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
 }
-
-/* TODO: Style .event-card, .event-date-badge, and .announcement-item below */

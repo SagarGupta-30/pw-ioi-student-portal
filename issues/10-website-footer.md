@@ -12,14 +12,14 @@ Beginner
 ## 4. Files Contributors Are Allowed to Modify
 - `css/footer.css`
 - `<!-- TEAM 10: WEBSITE FOOTER START / END -->` block in `index.html`
-- `<footer class="site-footer">` block in `pages/*.html` (to keep the footer consistent across all pages)
+- `<footer class="footer">` block in `pages/*.html` (to keep the footer consistent across all pages)
 
 ## 5. Implementation Requirements
 - Build a 3-column responsive footer grid:
   1. **Portal Branding & Disclaimer:** Short summary clearly stating **Unofficial Workshop Demo**.
   2. **Quick Navigation:** Working links to `index.html` and `pages/*.html` (note relative paths differ between `index.html` and `pages/*.html`).
   3. **Workshop Resources:** Links to `README.md`, `CONTRIBUTING.md`, or fictional campus helpdesk info.
-- Style hover states with `var(--accent-orange)` and keep the bottom bar clean.
+- Style hover states with warm orange (`#e86a24`) and keep the bottom bar clean.
 - Stack columns cleanly on mobile (`375px`).
 
 ## 6. Acceptance Criteria
